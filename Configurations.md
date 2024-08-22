@@ -178,12 +178,25 @@ Located in **Configure Settings** > **Custom D&D 5e** > **Configure Skills**.
 4. Enter a Label. _We'll enter 'Engineering'.
 5. Enter an Ability. _We'll enter 'int'._
 6. If desired, enter the path to an icon. _We'll leave this empty._
-7. If desired, paste a journal entry's UUID. _Our is 'Compendium.world.my-rules.JournalEntry.uYSsqgtEa0krxnEs.JournalEntryPage.jQtlphFXMiHfRY9m'.
+7. If desired, paste a journal entry's UUID. _Our's is 'Compendium.world.my-rules.JournalEntry.uYSsqgtEa0krxnEs.JournalEntryPage.jQtlphFXMiHfRY9m'.
 > [!TIP]
 > You can copy a journal entry's UUID by opening up the entry and left-clicking the passport icon in the window's header.
 8. Click 'Save and Close'.
 
 # Spell Schools
+
+Located in **Configure Settings** > **Custom D&D 5e** > **Configure Spell Schools**.
+
+## Create a New Spell School
+1. Click 'Create New'. _For our example, we'll create a Cartomancy school._
+2. Enter a Label. _'We'll enter 'Cartomancy'._
+3. If desired, enter the path to an icon. _Our's is 'my-icons/cartomancy.svg')
+> [!NOTE]
+> The icon will appear on the character sheet against any spells with the Spell School.
+4. If desired, paste a journal entry's UUID. _Our's is 'Compendium.world.my-rules.JournalEntry.r04xTaCjv1UK6GJn.JournalEntryPage.2H1TC6FJulrcA7jr'._
+> [!TIP]
+> You can copy a journal entry's UUID by opening up the entry and left-clicking the passport icon in the window's header.
+5. Click 'Save and Close'.
 
 # Tools
 
