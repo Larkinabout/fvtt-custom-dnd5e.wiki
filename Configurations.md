@@ -141,11 +141,47 @@ Located in **Configure Settings** > **Custom D&D 5e** > **Configure Item Rarity*
 
 # Languages
 
+Located in **Configure Settings** > **Custom D&D 5e** > **Configure Languages**.
+
+## Create a New Language
+1. Click 'Create New'. _For our example, we'll create a Snaketongue language._
+2. Enter a Key. _We'll enter 'snaketongue'._
+3. Enter a Label. _We'll enter 'Snaketongue'._
+4. If required, drag and drop the new Language into a language group. _Snaketongue is an exotic language, so we'll drop it onto the 'Exotic Languages' group._
+5. Click 'Save and Close'.
+
 # Max Level
+
+Located in **Configure Settings** > **Custom D&D 5e**.
+
+1. Edit the Max Level.
+2. Click 'Save Changes'.
 
 # Senses
 
+Located in **Configure Settings** > **Custom D&D 5e** > **Configure Senses**.
+
+## Create a New Sense
+1. Click 'Create New'. _For our example, we'll create Devil Sight._
+2. Enter a Key. _We'll enter 'devilsight'._
+3. Enter a Label. _We'll enter 'Devil Sight'._
+4. Click 'Save and Close'.
+
 # Skills
+
+Located in **Configure Settings** > **Custom D&D 5e** > **Configure Skills**.
+
+## Create a New Skill
+1. Click 'Create New'. _For our example, we'll create the Engineering skill._
+2. Enter a Key. _We'll enter 'eng'._
+3. Enter a Full Key. _We'll enter 'engineering'.
+4. Enter a Label. _We'll enter 'Engineering'.
+5. Enter an Ability. _We'll enter 'int'._
+6. If desired, enter the path to an icon. _We'll leave this empty._
+7. If desired, paste a journal entry's UUID. _Our is 'Compendium.world.my-rules.JournalEntry.uYSsqgtEa0krxnEs.JournalEntryPage.jQtlphFXMiHfRY9m'.
+> [!TIP]
+> You can copy a journal entry's UUID by opening up the entry and left-clicking the passport icon in the window's header.
+8. Click 'Save and Close'.
 
 # Spell Schools
 
