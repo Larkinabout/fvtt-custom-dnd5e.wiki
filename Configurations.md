@@ -19,6 +19,8 @@ Located in **Configure Settings** > **Custom D&D 5e** > **Configure Abilities**.
 6. If the ability can be improved with an Ability Score Improvement (ASI), tick the Include for ASI checkbox.
 7. Select a Type. Either 'Mental' or 'Physical'.
 8. Paste a journal entry's UUID into Reference. Otherwise, it can be left empty.
+> [!TIP]
+> You can copy an item's UUID by opening up the item and left-clicking the passport icon in the window's header.
 9. Click 'Save and Close'.
 
 ### Example
