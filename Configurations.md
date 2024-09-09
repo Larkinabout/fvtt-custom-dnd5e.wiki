@@ -88,6 +88,25 @@ Located in **Configure Settings** > **Custom D&D 5e** > **Configure Armor Calcul
 - Label: Intelligent Defense
 - Formula: 10 + @abilities.dex.mod + @abilities.int.mod
 
+# Armor Proficiencies
+
+Located in **Configure Settings** > **Custom D&D 5e** > **Configure Armor Proficiencies**.
+
+> [!NOTE]
+> The Armor Proficiencies configuration includes both Armor Proficiencies (Light, Medium, Heavy, and Shields) and Armor Types (Light Armor, Medium Armor, Heavy Armor, Shield, and Natural Armor). An Armor Proficiency groups one or more Armor Types together. For an Armor Type to show on a character sheet, it must be linked to an Armor Proficiency and a base item must exist with the matching Armor Type (see Create a New Armor). Similarly, an Armor Proficiency will only appear if it includes at least one Armor Type.
+
+## Create a New Armor Type
+1. Click 'Create New'.
+2. Enter a Key.
+3. Enter a Label.
+4. If required, drag and drop the new Armor Type onto an Armor Proficiency.
+5. Click 'Save and Close'.
+
+### Example
+- Key: buckler
+- Label: Buckler
+- Armor Proficiency: Shields
+
 # Currency
 
 Located in **Configure Settings** > **Custom D&D 5e** > **Configure Currency**.
@@ -306,3 +325,22 @@ Located in **Configure Settings** > **Custom D&D 5e** > **Configure Weapons**.
 ### Example
 - Key: stiletto
 - UUID: Compendium.world.my-items.Item.Hyd53SduzXC6DQy0
+
+# Weapon Proficiencies
+
+Located in **Configure Settings** > **Custom D&D 5e** > **Configure Weapon Proficiencies**.
+
+> [!NOTE]
+> The Weapon Proficiencies configuration includes both Weapon Proficiencies (Simple, Martial) and Weapon Types (Simple Melee, Simple Ranged, Martial Melee, Martial Ranged, Natural Weapons). A Weapon Proficiency groups one or more Weapon Types together. For a Weapon Type to show on a character sheet, it must be linked to a Weapon Proficiency and a base item must exist with the matching Weapon Type (see Create a New Weapon). Similarly, a Weapon Proficiency will only appear if it includes at least one Weapon Type.
+
+## Create a New Weapon Type
+1. Click 'Create New'.
+2. Enter a Key.
+3. Enter a Label.
+4. If required, drag and drop the new Armor Type onto an Weapon Proficiency.
+5. Click 'Save and Close'.
+
+### Example
+- Key: stiletto
+- Label: Stiletto
+- Weapon Proficiency: Simple Melee
