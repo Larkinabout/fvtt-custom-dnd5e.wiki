@@ -269,4 +269,38 @@ Located in **Configure Settings** > **Custom D&D 5e** > **Configure Spell School
 
 # Tools
 
-# Weapons 
+Located in **Configure Settings** > **Custom D&D 5e** > **Configure Tools**.
+
+## Create a New Tool
+1. Click 'Create New'.
+2. Enter a Key.
+3. Create a base item for the tool.
+> [!NOTE]
+> Base tool details, including its Tool Type (e.g., Artisan's Tools, Gaming Set, Musical Instrument), are contained within an item stored within a compendium. To create a new tool, you will need to create an Item compendium and create a base item within it.
+3. Paste the item's UUID.
+> [!TIP]
+> You can copy an item's UUID by opening up the item and left-clicking the passport icon in the window's header.
+4. Click 'Save and Close'.
+
+### Example
+- Key: sonicscrewdriver
+- UUID: Compendium.world.my-items.Item.eiZn1BwVg4nGqHWS
+
+# Weapons
+
+Located in **Configure Settings** > **Custom D&D 5e** > **Configure Weapons**.
+
+## Create a New Weapon
+1. Click 'Create New'.
+2. Enter a Key.
+3. Create a base item for the weapon.
+> [!NOTE]
+> Base weapon details, including its Weapon Type (e.g., Simple Melee, Simple Ranged, Martial Melee, etc.), are contained within an item stored within a compendium. To create a new tool, you will need to create an Item compendium and create a base item within it.
+3. Paste the item's UUID.
+> [!TIP]
+> You can copy an item's UUID by opening up the item and left-clicking the passport icon in the window's header.
+4. Click 'Save and Close'.
+
+### Example
+- Key: stiletto
+- UUID: Compendium.world.my-items.Item.Hyd53SduzXC6DQy0
