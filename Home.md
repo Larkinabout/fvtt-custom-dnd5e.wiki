@@ -1,1 +1,1 @@
-Welcome to the fvtt-custom-dnd5e wiki!
+- [Configurations](https://github.com/Larkinabout/fvtt-custom-dnd5e/wiki/Configurations)
