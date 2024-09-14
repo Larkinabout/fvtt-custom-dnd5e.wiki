@@ -107,6 +107,41 @@ Located in **Configure Settings** > **Custom D&D 5e** > **Configure Armor Profic
 - Label: Buckler
 - Armor Proficiency: Shields
 
+# Conditions
+
+Located in **Configure Settings** > **Custom D&D 5e** > **Configure Conditions**.
+
+> [!WARNING]
+> While core conditions are included to let users hide or edit their properties, proceed with caution—modifying these conditions may disrupt core functionality. For instance, the _Exhaustion_ condition cannot be hidden because it's essential for the character sheet to function properly.
+>
+> If issues arise from editing core conditions, you can restore the default settings. To reset all conditions to the core list, click the Reset to Default button in the Configure Conditions window. To reset a single condition, click the Edit button for that condition, then select Reset to Default in the Edit Condition window.
+
+## Create a New Condition
+1. Click 'Create New'.
+2. Enter a Key.
+3. Enter a Label.
+4. Pick an Icon.
+5. If desired, paste a journal entry's UUID into Reference.
+> [!TIP]
+> You can copy a journal entry's UUID by opening up the entry and left-clicking the passport icon in the window's header.
+> [!NOTE]
+> Reference can be left empty, but doing so causes the button on the character sheet to lose some styling. If you don't have a real reference, you can also just put any text to avoid the styling issue.
+6. If required, tick Include on HUD.
+> [!NOTE]
+> This determines whether the condition will show in the Token HUD's status effects menu.
+7. If required, tick Include on Sheet.
+> [!NOTE]
+> This determines whether the condition will show under Conditions on the character sheet.
+5. Click 'Save and Close'.
+
+### Example
+- Key: starved
+- Label: Starved
+- Icon: my-icons/gluttony.svg
+- Reference: Compendium.world.my-rules.JournalEntry.1TpkbEoS1K4WqKWX.JournalEntryPage.ObX4m75A6XRG1sG0
+- Include on HUD: True
+- Include on Sheet: True
+
 # Currency
 
 Located in **Configure Settings** > **Custom D&D 5e** > **Configure Currency**.
