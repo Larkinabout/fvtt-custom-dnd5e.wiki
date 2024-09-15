@@ -124,6 +124,7 @@ Located in **Configure Settings** > **Custom D&D 5e** > **Configure Conditions**
 5. If desired, paste a journal entry's UUID into Reference.
 > [!TIP]
 > You can copy a journal entry's UUID by opening up the entry and left-clicking the passport icon in the window's header.
+
 > [!NOTE]
 > Reference can be left empty, but doing so causes the button on the character sheet to lose some styling. If you don't have a real reference, you can also just put any text to avoid the styling issue.
 6. If required, tick Include on HUD.
