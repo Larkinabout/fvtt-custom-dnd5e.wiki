@@ -40,16 +40,18 @@ Located in **Configure Settings** > **Custom D&D 5e** > **Configure Actor Sizes*
 1. Click 'Create New'.
 2. Enter a Label.
 3. Enter an Abbreviation.
-4. Enter a Token Size.
+4. Enter Hit Die.
+5. Enter a Token Size.
 > [!NOTE]
 > Token Size determines the token's size relative to a scene's Grid Size. For example: 1 would be one times the grid size, 4 would be four times the grid size.
-5. Enter a Dynamic Token Scale. Otherwise, leave empty to default to 1.
-6. Enter a Capacity Multiplier.
-7. Click 'Save and Close'.
+6. Enter a Dynamic Token Scale. Otherwise, leave empty to default to 1.
+7. Enter a Capacity Multiplier.
+8. Click 'Save and Close'.
 
 ### Example
 - Label: Colossal
 - Abbreviation: Cl
+- Hit Die: 20
 - Token Size: 5
 - Capacity Multiplier: 5
 
