@@ -207,4 +207,4 @@ When taking a Long Rest, optionally requires spending Camp Supplies.
 
 </details>
 
-<p align="right">(<a href="#custom-dd-5e">back to top</a>)</p>
+<p align="right">(<a href="#gameplay">back to top</a>)</p>
