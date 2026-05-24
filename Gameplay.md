@@ -2,13 +2,13 @@
 
 Configure game mechanics and automation of core rules, optional variants and house rules.
 
-- [Bloodied]([#bloodied)
-- [Dead]([#dead)
-- [Instant Death]([#instant-death)
-- [Unconscious]([#unconscious)
-- [Death Saving Throws]([#death-saving-throws)
-- [Hit Points](#hit-points)
-  - [Massive Damage](#massive-damage)
+- [Bloodied]([Gameplay#bloodied)
+- [Dead]([Gameplay#dead)
+- [Instant Death]([Gameplay#instant-death)
+- [Unconscious]([Gameplay#unconscious)
+- [Death Saving Throws]([Gameplay#death-saving-throws)
+- [Hit Points](Gameplay#hit-points)
+  - [Massive Damage](Gameplay#massive-damage)
   - [Rolling Hit Points](#rolling-hit-points)
   - [Negative Hit Points](#negative-hit-points)
 - [Initiative Each Round](#initiative-each-round)
