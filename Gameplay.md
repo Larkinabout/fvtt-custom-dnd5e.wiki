@@ -2,23 +2,23 @@
 
 Configure game mechanics and automation of core rules, optional variants and house rules.
 
-- [Bloodied]([Gameplay#bloodied)
-- [Dead]([Gameplay#dead)
-- [Instant Death]([Gameplay#instant-death)
-- [Unconscious]([Gameplay#unconscious)
-- [Death Saving Throws]([Gameplay#death-saving-throws)
+- [Bloodied](Gameplay#bloodied)
+- [Dead](Gameplay#dead)
+- [Instant Death](Gameplay#instant-death)
+- [Unconscious](Gameplay#unconscious)
+- [Death Saving Throws](Gameplay#death-saving-throws)
 - [Hit Points](Gameplay#hit-points)
   - [Massive Damage](Gameplay#massive-damage)
-  - [Rolling Hit Points](#rolling-hit-points)
-  - [Negative Hit Points](#negative-hit-points)
-- [Initiative Each Round](#initiative-each-round)
-- [Award Inspiration](#award-inspiration)
-- [Average Damage](#average-damage)
-- [Mob Damage](#mob-damage)
-- [Probabilistic Damage](#probabilistic-damage)
-- [Prone](#prone)
-- [Resting](#resting)
-  - [Use Camp Supplies](#use-camp-supplies)
+  - [Rolling Hit Points](Gameplay#rolling-hit-points)
+  - [Negative Hit Points](Gameplay#negative-hit-points)
+- [Initiative Each Round](Gameplay#initiative-each-round)
+- [Award Inspiration](Gameplay#award-inspiration)
+- [Average Damage](Gameplay#average-damage)
+- [Mob Damage](Gameplay#mob-damage)
+- [Probabilistic Damage](Gameplay#probabilistic-damage)
+- [Prone](Gameplay#prone)
+- [Resting](Gameplay#resting)
+  - [Use Camp Supplies](Gameplay#use-camp-supplies)
 
 ## Help guide
 
